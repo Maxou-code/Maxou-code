@@ -1,11 +1,11 @@
-# Maxou-code ! 👋
+# Maxou-code
 
 Je suis un passionné de **programmation en C/C++ et de systèmes embarqués**.  
 Je développe des projets ambitieux allant de **robots autonomes** à des applications matérielles complexes.
 
 ---
 
-## 🚀 Projets en vedette
+## Projets en vedette
 
 ### Rover
 Mon projet principal : un **robot autonome** que je développe avec ESP et Arduino.  
